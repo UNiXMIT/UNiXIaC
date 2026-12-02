@@ -198,11 +198,11 @@ To find your public IP address:
 
 1. In a command prompt, execute the following command:
     ```
-    ssh sshmyip.com
+    ssh ipv4.sshmyip.com
     ```
 2. You should see your IP address returned in the format:
     ```
-    >ssh sshmyip.com
+    >ssh ipv4.sshmyip.com
     {
     "comment": "##     Your IP Address is xxx.xxx.xxx.xxx (50847)     ##",
     "family": "ipv4",
@@ -213,8 +213,8 @@ To find your public IP address:
     "website": "https://github.com/packetsar/checkmyip",
     "sponsor": "Sponsored by ConvergeOne, https://www.convergeone.com/"
     }
-    Connection to sshmyip.com closed by remote host.
-    Connection to sshmyip.com closed.
+    Connection to ipv4.sshmyip.com closed by remote host.
+    Connection to ipv4.sshmyip.com closed.
     ```
 
 > **NOTE:** HTTP(S) traffic on Rocket laptops is routed through a proxy, even when the device is not connected to the VPN. As a result, if you check your public IP address using a website in a browser, the IP address displayed may differ from the one used for SSH or RDP connections.
