@@ -511,3 +511,16 @@
     state: started
   when: edVer | int >= 90
   tags: ed
+
+- name: Everyone permissions on xa directory
+  win_acl:
+    user: Everyone
+    path: C:\Program Files (x86)\Micro Focus\Enterprise Developer\src\enterpriseserver\xa
+    type: allow
+    rights: FullControl
+  tags: ed
+
+- name: Set xa directory on PATH
+  win_path:
+    elements: C:\Program Files (x86)\Micro Focus\Enterprise Developer\src\enterpriseserver\xa
+  tags: default

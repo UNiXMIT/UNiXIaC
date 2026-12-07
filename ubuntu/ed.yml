@@ -217,3 +217,10 @@
       certificate=""
       keyfile=""
   become: yes
+
+- name: Everyone permissions on xa directory
+  ansible.builtin.file:
+    path: '{{ installPath }}/src/enterpriseserver/xa'
+    mode: 'a+rwX'
+    recurse: yes
+  become: yes
